@@ -1,4 +1,4 @@
-# Open Content Decryption Module Project Workflow 
+# OCDM Project Workflow 
 
 ## Issues
 
