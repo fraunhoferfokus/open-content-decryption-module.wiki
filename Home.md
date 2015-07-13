@@ -53,4 +53,4 @@ Mainly, this workflow follows the [Integration-Manager-Workflow](http://git-scm.
 
 ## Communication
 
-Besides utilizing GitHub's 'issues' feature this project communicates via the 'opencdm' Google group:  [https://groups.google.com/d/forum/dashjs](https://groups.google.com/d/forum/opencdm).
+Besides utilizing GitHub's 'issues' feature this project communicates via the 'opencdm' Google group:  [https://groups.google.com/d/forum/opencdm](https://groups.google.com/d/forum/opencdm).
