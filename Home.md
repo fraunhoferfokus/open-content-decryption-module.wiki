@@ -50,3 +50,7 @@ We expect tests to be written before or while patches/features are developed. Pl
 5. The integrator/reviewer will merge/reject the PR. Tests will help to judge.  
 
 Mainly, this workflow follows the [Integration-Manager-Workflow](http://git-scm.com/book/en/Distributed-Git-Distributed-Workflows#Integration-Manager-Workflow).
+
+## Communication
+
+Besides utilizing GitHub's 'issues' feature this project communicates via the 'opencdm' Google group:  [https://groups.google.com/d/forum/dashjs](https://groups.google.com/d/forum/opencdm).
