@@ -44,7 +44,7 @@ We expect tests to be written before or while patches/features are developed. Pl
 2. **Write a test** Ideally, you write a test in advance to your development (see prior section). Of course, adjustments can/will occur.
 3. **Do the work** 
  1. Start from a clean (feature) branch on your fork!
- 2. Code. Commit often. 
+ 2. Code. Commit often. Check [coding style](http://dev.chromium.org/developers/coding-style)
  3. Push to your branch to your public fork. 
 4. **Raise PR** Raise a *Pull request*. State against which Issue you are raising the PR (Reference the issue, using hashmarks). Point to tests.
 5. The integrator/reviewer will merge/reject the PR. Tests will help to judge.  
